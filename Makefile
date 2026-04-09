@@ -1,4 +1,4 @@
-NAME := minishell
+NAME := shell
 CC := clang
 CFLAGS := -Wall -Wextra -O2
 IFLAGS := -I./src

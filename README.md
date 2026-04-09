@@ -1,5 +1,6 @@
-# Minishell -- A simple C shell
+# My custom shell
 
+This is my custom shell project. A minimal shell with a friendly user interface and a syntax similar to Bash.
 ![Shell picture](./shell.png)
 
 # Authors:
@@ -8,12 +9,12 @@
 
 # Building
 
-To build `minishell`, use the following:
+To build `shell`, use the following:
 `make`
 
 ## Installing
 
-Once you have compiled `minishell`, move the executable within your `$PATH`.
+Once you have compiled `shell`, move the executable within your `$PATH`.
 Then you can move the `default.sh` file to either `~/.hshrc` or `$XDG_CONFIG_HOME/hsh/profile.sh`.
 
 If you want to enable completion, then set the `SHELL_COMPLETION` variable to the locaiton of the `completion` folder.
@@ -48,6 +49,7 @@ If a profile still couldn't be sourced, the default profile will be used.
 ## Regex / Pattern matching
 
 Pattern matching is partially implemented to follow bash's rules.
+
 Notable exceptions include the following:
  - Character class range aren't implemented: `[a-z]`, `[aZ-0a]` (etc..) haven't been
  implemented
@@ -85,7 +87,6 @@ The shell supports the following loop constructs:
  - `while CMD; do CMD-LIST; done`
  Run `CMD-LIST` while `CMD` is **true** (returns 0)
  - `until CMD; do CMD-LIST; done`
- Run `CMD-LIST` while `CMD` is **false** (returns non-zero)
  - `for IDENT in LIST; do CMD-LIST; done`
  Run `CMD-LIST` for each element in `LIST`, mapping each value in `LIST` to `IDENT`.
 
